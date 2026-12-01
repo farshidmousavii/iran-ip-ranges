@@ -1,4 +1,4 @@
-# last fetch: 2026-11-30 10:53:04 +0330
+# last fetch: 2026-12-01 05:03:29 +0330
 #!/bin/sh
 # Iran IP lists for OpenWRT
 # Copy this file to your router and run: sh /etc/iran-ip.sh
@@ -837,8 +837,6 @@ ipset add iran-v4 152.89.12.0/22
 ipset add iran-v4 152.89.44.0/22
 ipset add iran-v4 153.51.0.0/19
 ipset add iran-v4 153.51.128.0/19
-ipset add iran-v4 154.80.129.0/24
-ipset add iran-v4 154.80.131.0/24
 ipset add iran-v4 157.119.188.0/22
 ipset add iran-v4 158.58.0.0/17
 ipset add iran-v4 158.58.184.0/21
@@ -878,8 +876,6 @@ ipset add iran-v4 176.126.120.0/24
 ipset add iran-v4 176.126.223.0/24
 ipset add iran-v4 176.221.64.0/21
 ipset add iran-v4 176.223.80.0/21
-ipset add iran-v4 177.111.237.0/24
-ipset add iran-v4 177.122.207.0/24
 ipset add iran-v4 178.21.40.0/21
 ipset add iran-v4 178.21.160.0/21
 ipset add iran-v4 178.22.72.0/21
