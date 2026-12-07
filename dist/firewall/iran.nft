@@ -1,4 +1,4 @@
-# last fetch: 2026-12-06 23:39:45 +0330
+# last fetch: 2026-12-07 10:49:13 +0330
 # Iran IP subnets for nftables
 # include this file:  include "/etc/nftables/iran.nft"
 # or copy the sets into your existing table
@@ -734,7 +734,7 @@ table inet iran_ip {
       94.183.173.0/24,
       94.183.175.0/24,
       94.183.176.0/24,
-      94.183.180.0/23,
+      94.183.180.0/24,
       94.183.192.0/23,
       94.183.194.0/24,
       94.183.207.0/24,
