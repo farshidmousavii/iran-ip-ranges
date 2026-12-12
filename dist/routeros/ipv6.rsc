@@ -1,4 +1,4 @@
-# last fetch: 2026-12-11 12:32:11 +0330
+# last fetch: 2026-12-12 09:03:49 +0330
 /ip firewall address-list remove [/ip firewall address-list find list=IRANv6]
 /ip firewall address-list
 add list=IRANv6 address=2001:678:b0::/46
@@ -159,7 +159,6 @@ add list=IRANv6 address=2a05:1340::/29
 add list=IRANv6 address=2a05:1440::/29
 add list=IRANv6 address=2a05:1a00::/26
 add list=IRANv6 address=2a05:2580::/29
-add list=IRANv6 address=2a05:2d80::/48
 add list=IRANv6 address=2a05:3100::/29
 add list=IRANv6 address=2a05:3800::/29
 add list=IRANv6 address=2a05:3e40::/29
@@ -538,6 +537,7 @@ add list=IRANv6 address=2a14:1d40::/29
 add list=IRANv6 address=2a14:1dc0::/29
 add list=IRANv6 address=2a14:2200::/29
 add list=IRANv6 address=2a14:2340::/29
+add list=IRANv6 address=2a14:2380::/29
 add list=IRANv6 address=2a14:23c0::/29
 add list=IRANv6 address=2a14:2740::/29
 add list=IRANv6 address=2a14:2880::/29
