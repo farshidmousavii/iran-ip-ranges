@@ -1,4 +1,4 @@
-# last fetch: 2026-12-19 20:18:23 +0330
+# last fetch: 2026-12-20 00:32:21 +0330
 /ip firewall address-list remove [/ip firewall address-list find list=IRANv6]
 /ip firewall address-list
 add list=IRANv6 address=2001:678:b0::/46
