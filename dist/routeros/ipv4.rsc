@@ -1,4 +1,4 @@
-# last fetch: 2026-12-29 18:17:10 +0330
+# last fetch: 2026-12-30 02:48:02 +0330
 /ip firewall address-list remove [/ip firewall address-list find list=IRAN]
 /ip firewall address-list
 add list=IRAN address=2.57.3.0/24
@@ -53,7 +53,6 @@ add list=IRAN address=5.253.24.0/22
 add list=IRAN address=5.253.65.0/24
 add list=IRAN address=5.253.96.0/22
 add list=IRAN address=5.253.225.0/24
-add list=IRAN address=14.102.14.0/24
 add list=IRAN address=31.2.128.0/17
 add list=IRAN address=31.7.64.0/20
 add list=IRAN address=31.7.88.0/22

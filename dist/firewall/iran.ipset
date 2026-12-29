@@ -1,4 +1,4 @@
-# last fetch: 2026-12-29 18:17:10 +0330
+# last fetch: 2026-12-30 02:48:02 +0330
 # Iran IPv4 subnets
 create iran-v4 hash:net family inet hashsize 1024 maxelem 65536
 flush iran-v4
@@ -54,7 +54,6 @@ add iran-v4 5.253.24.0/22
 add iran-v4 5.253.65.0/24
 add iran-v4 5.253.96.0/22
 add iran-v4 5.253.225.0/24
-add iran-v4 14.102.14.0/24
 add iran-v4 31.2.128.0/17
 add iran-v4 31.7.64.0/20
 add iran-v4 31.7.88.0/22
