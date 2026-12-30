@@ -1,4 +1,4 @@
-# last fetch: 2026-12-30 17:25:04 +0330
+# last fetch: 2026-12-31 02:56:52 +0330
 # Iran IP subnets for nftables
 # include this file:  include "/etc/nftables/iran.nft"
 # or copy the sets into your existing table
