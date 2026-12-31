@@ -1,4 +1,4 @@
-# last fetch: 2026-12-31 09:14:36 +0330
+# last fetch: 2026-12-31 17:39:02 +0330
 #!/bin/sh
 # Iran IP lists for OpenWRT
 # Copy this file to your router and run: sh /etc/iran-ip.sh
